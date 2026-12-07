@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+*.log
+
+# Keep local potentially sensitive source extracts out of a public portfolio
+data/raw/
+raw/
+*query_results*csv
+*join_date*.xlsx
+SQL.docx
+SQL.pdf
